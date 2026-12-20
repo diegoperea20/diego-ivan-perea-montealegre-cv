@@ -6,8 +6,12 @@ function Projects() {
   return (
     <div className='my-projects'>
         <h2 className='my-project-subtiitle'  id="Projects">Projects <h6>More than 250 projects in github</h6></h2>
+         {/*   <CardProject url="https://url.app" title="YOURTITLE" text="YOUR TEXT. 20XX "/>  */}
 
-
+        <CardProject url="https://detectortechwebs.vercel.app" title="detectortechwebs" text="Web technology detector. Paste a URL and the app identifies the stack the site is built with: web server, CDN, languages, frameworks, JavaScript libraries, UI, fonts, CMS, analytics and hosting/PaaS. 2026 "/> 
+        <CardProject url="https://mic-cam-tested.vercel.app" title="MicCamTest" text="Static, bilingual (Spanish / English) web app to test microphone, headphones/speakers and camera, and to record voice or video directly in the browser. All processing happens on the client: recordings live only in memory as a Blob until they are downloaded, and nothing is uploaded to a server.2026 "/> 
+        <CardProject url="https://github-repository-size.vercel.app" title="GitHub-repository-size" text="Web app to check the size of any public GitHub repository using the official API. It shows the size field as reported by GitHub (in KB) and its MB/GB conversion, along with useful repository data. 2026 "/> 
+        <CardProject url="https://github.com/diegoperea20/rust-REST-API-with-JWT-and-Google-OAuth" title="rust-REST-API-with-JWT-and-Google-OAuth" text="Rust authentication API, including JWT authentication and Google OAuth aplications tasks. 2026 "/> 
         <CardProject url="https://github.com/diegoperea20/YT-Playlist-Random-Extension" title="YT-Playlist-Random-Extension" text="t mixes and shuffles playlists from YouTube and YouTube Music and plays them with the native YouTube player (no own player is included). (Chrome / Brave). 2026 "/> 
         <CardProject url="https://yt-playlist-randomizer.vercel.app" title="YT Playlist Randomizer" text="Dark web app where you paste YouTube and YouTube Music playlist URLs, shuffle them with the randomization mode of your choice, and play them with a full-featured player: an Up next queue, a bottom bar with controls, a seekable progress bar, volume, repeat, shuffle, and drag & drop to reorder the queue. 2026 "/> 
         <CardProject url="https://github.com/diegoperea20/OpenJustDance" title="OpenJustDance" text="Open-source dance game with AI pose estimation. Turn any dance video into a playable choreography for 1 – 4 dancers, then play it with a webcam: pick your dancer, follow the reference video, and get scored in real time. Built with PySide6 + YOLO-Pose + MediaPipe + BoT-SORT + InsightFace. 2026 "/>       
